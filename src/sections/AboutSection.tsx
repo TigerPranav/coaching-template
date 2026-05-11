@@ -77,11 +77,17 @@ export function AboutSection() {
               ))}
             </motion.ul>
 
-            <motion.div variants={fadeUp} className="mt-8 flex flex-wrap gap-3">
-              <a href="#courses" className="rounded-full bg-blue-600 px-6 py-3 text-sm font-bold text-white">
+            <motion.div variants={fadeUp} className="mt-8 flex flex-wrap gap-[14px]">
+              <a
+                href="#courses"
+                className="btn-motion-lift btn-primary-solid inline-flex items-center gap-2 rounded-full bg-blue-600 px-7 py-[13px] text-[15px] font-semibold text-white hover:bg-blue-700"
+              >
                 View Courses
               </a>
-              <a href="#enquiry" className="rounded-full border-2 border-blue-600 px-6 py-3 text-sm font-bold text-blue-600">
+              <a
+                href="#enquiry"
+                className="btn-motion-lift inline-flex items-center gap-2 rounded-full border-2 border-blue-600 px-[26px] py-3 text-[15px] font-semibold text-blue-600 hover:bg-blue-600 hover:text-white"
+              >
                 Book Free Demo
               </a>
             </motion.div>

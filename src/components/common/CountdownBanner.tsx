@@ -9,7 +9,7 @@ export function CountdownBanner() {
 
   return (
     <div className="sticky top-0 z-50 flex flex-wrap items-center justify-center gap-2 bg-gradient-to-r from-red-600 to-orange-500 px-3 py-3 text-center text-sm font-semibold text-white">
-      <span>Admissions Open - Limited Seats Left! Scholarship Test Ends In:</span>
+      <span>🔥 Admissions Open — Limited Seats Left! Scholarship Test Ends In:</span>
       <div className="flex items-center gap-2">
         <span className="rounded-md bg-white/20 px-2 py-1 font-extrabold">{days}d</span>
         <span className="rounded-md bg-white/20 px-2 py-1 font-extrabold">{hours}h</span>

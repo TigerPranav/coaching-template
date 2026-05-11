@@ -27,14 +27,14 @@ export const siteConfig: SiteConfig = {
   navLinks: [
     { label: "About", href: "#about" },
     { label: "Courses", href: "#courses" },
+    { label: "Results", href: "#results" },
     { label: "Faculty", href: "#faculty" },
-    { label: "Testimonials", href: "#testimonials" },
-    { label: "Enquiry", href: "#enquiry" },
+    { label: "Contact", href: "#contact" },
   ],
   heroStats: [
     { label: "Students Trained", value: 5000, suffix: "+" },
     { label: "Result Rate", value: 98, suffix: "%" },
-    { label: "Years Experience", value: 10, suffix: "+" },
+    { label: "Years Exp.", value: 10, suffix: "+" },
     { label: "Expert Faculty", value: 50, suffix: "+" },
   ],
 };

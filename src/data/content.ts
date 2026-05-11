@@ -12,12 +12,14 @@ import type {
 } from "../types/site";
 
 export const marqueeItems = [
-  "NEET 2024 - 45 Selections",
-  "JEE Advanced - 12 Qualifiers",
-  "MPSC 2024 - 28 Selections",
-  "UPSC Prelims - 7 Cleared",
-  "SSC CGL - 35 Selections",
-  "Banking - 60+ Placed",
+  "NEET 2024 — 45 Selections",
+  "JEE Advanced — 12 Qualifiers",
+  "MPSC 2024 — 28 Selections",
+  "UPSC Prelims — 7 Cleared",
+  "SSC CGL — 35 Selections",
+  "Banking — 60+ Placed",
+  "5000+ Students Trained",
+  "10+ Years Trusted Excellence",
 ];
 
 export const aboutContent: AboutContent = {
@@ -111,13 +113,36 @@ export const courses: Course[] = [
       "GK and Banking awareness",
     ],
   },
+  {
+    id: "school",
+    tag: "School Classes",
+    title: "8th – 12th Classes",
+    description:
+      "Strong foundation classes for school students with science and commerce streams.",
+    duration: "Academic Year",
+    timing: "Daily Batches",
+    icon: "📖",
+    gradient: "from-violet-100 to-purple-200",
+    features: ["CBSE & State Board", "Doubt solving every day", "Homework tracking"],
+  },
+  {
+    id: "english",
+    tag: "Soft Skills",
+    title: "Spoken English",
+    description: "Build fluency and confidence in spoken English for professional and academic success.",
+    duration: "3 Months",
+    timing: "Morning / Evening",
+    icon: "🗣️",
+    gradient: "from-emerald-100 to-teal-200",
+    features: ["Group conversation sessions", "Vocabulary & grammar", "Interview preparation"],
+  },
 ];
 
 export const facultyMembers: Faculty[] = [
   {
     id: "suresh",
     name: "Dr. Suresh Joshi",
-    subject: "Physics - JEE/NEET",
+    subject: "Physics — JEE/NEET",
     experience: "15 Years | Ex-IIT Kharagpur",
     avatar: "👨‍🔬",
     badges: ["IIT Alumni", "200+ Toppers"],
@@ -125,7 +150,7 @@ export const facultyMembers: Faculty[] = [
   {
     id: "meena",
     name: "Dr. Meena Kulkarni",
-    subject: "Biology - NEET",
+    subject: "Biology — NEET",
     experience: "12 Years | MBBS + M.Sc",
     avatar: "👩‍⚕️",
     badges: ["NEET Specialist", "150+ Selections"],
@@ -133,7 +158,7 @@ export const facultyMembers: Faculty[] = [
   {
     id: "ravi",
     name: "Prof. Ravi Sharma",
-    subject: "Mathematics - JEE/SSC",
+    subject: "Mathematics — JEE/SSC",
     experience: "10 Years | NIT Nagpur",
     avatar: "👨‍💻",
     badges: ["NIT Alumni", "Advanced Math"],
@@ -155,7 +180,7 @@ export const testimonials: Testimonial[] = [
     role: "NEET AIR 47 | 2024",
     initials: "RS",
     message:
-      "Joining BFA was the best decision of my life. The faculty is incredible and genuinely invested in each student's success.",
+      "Joining BFA was the best decision of my life. The faculty is incredible — patient, knowledgeable, and genuinely invested in every student's success. I cleared NEET with AIR 47.",
   },
   {
     id: "rajesh",
@@ -163,7 +188,7 @@ export const testimonials: Testimonial[] = [
     role: "Parent of JEE Topper | 2024",
     initials: "RM",
     message:
-      "BFA gave my daughter structure, confidence and the right environment. She got into IIT Bombay and we are very happy.",
+      "As a parent, I was worried about my daughter's preparation. BFA gave her structure, confidence, and the right environment. She got into IIT Bombay — we couldn't be prouder!",
   },
   {
     id: "amit",
@@ -171,7 +196,7 @@ export const testimonials: Testimonial[] = [
     role: "MPSC Rank 12 | 2023",
     initials: "AK",
     message:
-      "Recorded lectures and weekly tests kept me on track all year. The preparation process felt very structured and practical.",
+      "The recorded lecture feature was a lifesaver. I could revise difficult topics multiple times. Weekly tests kept me on track throughout my MPSC journey.",
   },
   {
     id: "sneha",
@@ -179,7 +204,15 @@ export const testimonials: Testimonial[] = [
     role: "SBI PO Selected | 2024",
     initials: "SP",
     message:
-      "Small batch size made all the difference. My doubts were solved personally and I cracked SBI PO in my first attempt.",
+      "Small batch size makes all the difference. My doubts were always addressed personally. BFA helped me crack SBI PO in my first attempt!",
+  },
+  {
+    id: "vishal",
+    name: "Vishal Desai",
+    role: "SSC CGL Rank 89 | 2024",
+    initials: "VD",
+    message:
+      "The career counselling at BFA is exceptional. They helped me decide between MPSC and UPSC and guided me throughout. Cleared SSC CGL with Rank 89.",
   },
 ];
 
@@ -190,11 +223,21 @@ export const whyChooseFeatures: Feature[] = [
     title: "Expert Faculty",
     description: "IIT / NIT alumni + Civil Services toppers teaching your subjects.",
   },
-  { id: "weekly-tests", icon: "📝", title: "Weekly Tests", description: "Regular tests to track progress and improve speed." },
+  {
+    id: "weekly-tests",
+    icon: "📝",
+    title: "Weekly Tests",
+    description: "Regular chapter and full-syllabus tests to track progress.",
+  },
   { id: "doubt-solving", icon: "🙋", title: "Doubt Solving", description: "Daily doubt-clearing sessions so no question stays unanswered." },
   { id: "digital-notes", icon: "📱", title: "Digital Notes", description: "Structured PDF notes and study material delivered digitally." },
   { id: "recorded", icon: "🎥", title: "Recorded Lectures", description: "Missed a class? Watch recorded lectures anytime on our app." },
-  { id: "parent-reports", icon: "👪", title: "Parent Reports", description: "Monthly reports and parent-teacher meetings." },
+  {
+    id: "parent-reports",
+    icon: "👪",
+    title: "Parent Reports",
+    description: "Monthly performance reports and parent-teacher meetings.",
+  },
   { id: "small-batches", icon: "🔬", title: "Small Batches", description: "Maximum 30 students per batch for personalised attention." },
   { id: "career-guidance", icon: "🧭", title: "Career Guidance", description: "One-on-one counselling to help students find the right path." },
 ];
@@ -229,7 +272,7 @@ export const scholarshipCards: ScholarshipCard[] = [
     tag: "📝 Test Series",
     title: "Online Mock Test Series",
     description:
-      "Comprehensive test series for NEET, JEE, MPSC & SSC with detailed analysis, ranks and improvement suggestions.",
+      "Comprehensive test series for NEET, JEE, MPSC & SSC with detailed analysis, rank predictions and improvement suggestions.",
     gradient: "from-emerald-600 to-teal-600",
     cta: "Join Test Series →",
   },

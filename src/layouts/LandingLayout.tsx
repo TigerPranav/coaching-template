@@ -1,5 +1,5 @@
 import { CountdownBanner } from "../components/common/CountdownBanner";
-import { FloatingWhatsApp } from "../components/common/FloatingWhatsApp";
+// import { FloatingWhatsApp } from "../components/common/FloatingWhatsApp";
 import { LeadPopup } from "../components/common/LeadPopup";
 import { MobileStickyCTA } from "../components/common/MobileStickyCTA";
 import { ScrollProgress } from "../components/common/ScrollProgress";
@@ -47,7 +47,7 @@ export function LandingLayout() {
         <ContactSection />
       </main>
       <FooterSection />
-      <FloatingWhatsApp />
+      {/* <FloatingWhatsApp /> — re-enable when client provides WhatsApp number */}
       <MobileStickyCTA />
       <LeadPopup />
     </>

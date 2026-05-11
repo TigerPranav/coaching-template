@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap");
 @import "tailwindcss";
 
 :root {
@@ -8,6 +8,136 @@
   --color-secondary: #0f172a;
   --color-accent: #f59e0b;
   --color-accent-secondary: #10b981;
+  --shadow-btn-primary: 0 4px 20px rgba(37, 99, 235, 0.3);
+  --shadow-btn-primary-hover: 0 8px 28px rgba(37, 99, 235, 0.38);
+  --shadow-btn-white: 0 4px 20px rgba(255, 255, 255, 0.3);
+  --shadow-btn-white-hover: 0 8px 28px rgba(255, 255, 255, 0.42);
+}
+
+/* Hero background motion (matches reference HTML) */
+@keyframes hero-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes hero-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hero-pulse-ring {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+.animate-hero-float {
+  animation: hero-float 5s ease-in-out infinite;
+}
+
+.animate-hero-float-delayed {
+  animation: hero-float 5s ease-in-out infinite;
+  animation-delay: -2.5s;
+}
+
+.animate-hero-notification {
+  animation: hero-float 7s ease-in-out infinite;
+}
+
+/* Button hover motion (matches .btn-primary / .btn-outline / .nav-demo / .form-submit in reference) */
+.btn-motion-lift {
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.btn-motion-lift:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary-solid {
+  box-shadow: var(--shadow-btn-primary);
+}
+
+.btn-primary-solid:hover {
+  box-shadow: var(--shadow-btn-primary-hover);
+}
+
+.btn-submit-solid {
+  box-shadow: var(--shadow-btn-primary);
+}
+
+.btn-submit-solid:hover {
+  box-shadow: var(--shadow-btn-primary-hover);
+}
+
+.btn-white-solid {
+  box-shadow: var(--shadow-btn-white);
+}
+
+.btn-white-solid:hover {
+  box-shadow: var(--shadow-btn-white-hover);
+}
+
+/* Course row CTA shimmer (matches .course-cta::after in reference) */
+.course-cta-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.course-cta-shine::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: skewX(-20deg);
+  transition: left 0.4s ease;
+}
+
+.group:hover .course-cta-shine::after {
+  left: 150%;
+}
+
+/* Testimonials slider dots (matches .slider-dot in reference) */
+.testimonials-swiper .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: #e2e8f0;
+  opacity: 1;
+  transition:
+    width 0.25s ease,
+    border-radius 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.testimonials-swiper .swiper-pagination-bullet-active {
+  width: 28px;
+  border-radius: 5px;
+  background: var(--color-primary);
+}
+
+.font-quote {
+  font-family: "Crimson Pro", Georgia, serif;
 }
 
 * {
@@ -31,7 +161,7 @@ body {
 }
 
 .marquee-track {
-  animation: marquee 24s linear infinite;
+  animation: marquee 20s linear infinite;
 }
 
 @keyframes marquee {
@@ -45,6 +175,12 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   .marquee-track {
+    animation: none;
+  }
+
+  .animate-hero-float,
+  .animate-hero-float-delayed,
+  .animate-hero-notification {
     animation: none;
   }
 }

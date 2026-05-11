@@ -56,11 +56,11 @@ export function MagneticButton(props: MagneticButtonProps | MagneticLinkProps) {
   };
 
   if (props.as === "a") {
-    const { ...rest } = props;
-    return <motion.a {...rest} {...common} />;
+    const { as, strength: _s, className: _c, children: _ch, ...rest } = props;
+    return <motion.a {...(rest as Parameters<typeof motion.a>[0])} {...common} />;
   }
 
-  const { ...rest } = props;
-  return <motion.button {...rest} {...common} />;
+  const { strength: _s2, className: _c2, children: _ch2, ...rest } = props;
+  return <motion.button {...(rest as Parameters<typeof motion.button>[0])} {...common} />;
 }
 
