@@ -90,7 +90,6 @@ export function InquirySection() {
                 <input type="text" placeholder="Parent's name" className={inputClass} />
               </div>
             </div>
-
             <div className="mt-3.5 grid gap-3.5 sm:grid-cols-2">
               <div className="flex flex-col gap-1.5">
                 <label className="text-[13px] font-semibold text-slate-900">Mobile Number *</label>

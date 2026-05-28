@@ -49,6 +49,7 @@ export function Navbar() {
               >
                 <FiPhone aria-hidden /> {siteConfig.phone}
               </a> */}
+              
               <a
                 href="#enquiry"
                 className="btn-motion-lift btn-primary-solid inline-flex rounded-full bg-blue-600 px-5 py-2 text-sm font-bold text-white hover:bg-blue-700"
