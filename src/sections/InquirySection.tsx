@@ -1,8 +1,8 @@
 import { useState } from "react";
 import type { FormEvent } from "react";
 import { motion } from "framer-motion";
-import { FiPhoneCall } from "react-icons/fi";
-import { siteConfig } from "../config/siteConfig";
+// import { FiPhoneCall } from "react-icons/fi";
+// import { siteConfig } from "../config/siteConfig";
 import { Container } from "../components/ui/Container";
 
 const demoVideos = [
@@ -159,12 +159,12 @@ export function InquirySection() {
               >
                 💬 WhatsApp Instead
               </a> */}
-              <a
+              {/* <a
                 href={`tel:${siteConfig.phone}`}
                 className="btn-motion-lift flex w-full items-center justify-center gap-2 rounded-xl border-2 border-blue-600 bg-transparent py-2.5 text-[13px] font-bold text-blue-600 hover:bg-blue-600 hover:text-white sm:flex-1"
               >
                 <FiPhoneCall aria-hidden /> Call Us Now
-              </a>
+              </a> */}
             </div>
           </motion.form>
         </div>

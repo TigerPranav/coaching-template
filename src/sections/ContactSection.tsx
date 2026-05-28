@@ -49,12 +49,12 @@ export function ContactSection() {
             ))}
 
             <motion.div variants={fadeUp} className="flex flex-wrap gap-3 pt-1">
-              <a
+              {/* <a
                 href={`tel:${siteConfig.phone}`}
                 className="btn-motion-lift btn-primary-solid inline-flex items-center gap-2 rounded-full bg-blue-600 px-7 py-[13px] text-[15px] font-semibold text-white hover:bg-blue-700"
               >
                 📞 Call Now
-              </a>
+              </a> */}
               {/* WhatsApp — enable when client provides number
               <a
                 href={`https://wa.me/${siteConfig.whatsappNumber}`}

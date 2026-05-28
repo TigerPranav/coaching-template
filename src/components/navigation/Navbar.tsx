@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { FiMenu, FiPhone, FiX } from "react-icons/fi";
+import { FiMenu,  FiX } from "react-icons/fi";
+// FiPhone,
 import { siteConfig } from "../../config/siteConfig";
 import { Container } from "../ui/Container";
 
@@ -42,12 +43,12 @@ export function Navbar() {
             </div>
 
             <div className="hidden items-center gap-2 md:flex">
-              <a
+              {/* <a
                 href={`tel:${siteConfig.phone}`}
                 className="btn-motion-lift inline-flex items-center gap-2 rounded-full bg-slate-100 px-4 py-2 text-sm font-bold text-slate-900 hover:bg-blue-50 hover:text-blue-600"
               >
                 <FiPhone aria-hidden /> {siteConfig.phone}
-              </a>
+              </a> */}
               <a
                 href="#enquiry"
                 className="btn-motion-lift btn-primary-solid inline-flex rounded-full bg-blue-600 px-5 py-2 text-sm font-bold text-white hover:bg-blue-700"
@@ -79,13 +80,13 @@ export function Navbar() {
               Enquiry
             </a>
             <div className="flex flex-col gap-3 p-3">
-              <a
+              {/* <a
                 href={`tel:${siteConfig.phone}`}
                 onClick={() => setOpen(false)}
                 className="btn-motion-lift btn-primary-solid grid place-content-center rounded-full bg-blue-600 py-3 text-center text-sm font-bold text-white"
               >
                 📞 Call Now
-              </a>
+              </a> */}
               <a
                 href="#enquiry"
                 onClick={() => setOpen(false)}
